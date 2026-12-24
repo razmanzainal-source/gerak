@@ -13,15 +13,15 @@
      ------------------------------------------------------------------------ */
   const LANG_KEY = 'gerak-lang';
   const EN = {
-    title: 'GERAK — Every Move Matters. | Offline-first wellness app',
+    title: 'GERAK — You don’t have to be an athlete to start living healthier. | Offline-first wellness app',
     description:
-      'From 105kg and one panic attack, Razman Zainal built GERAK — an offline-first wellness app to move, rest and calm your mind. Free to start, no account, no ads.',
-    ogTitle: 'GERAK — Every Move Matters.',
+      'Start with one small step. Track movement, protect your rest, calm your mind and understand your nutrition in GERAK — an offline-first wellness app. Free to start; GERAK Pro introductory price RM9.90, one-time payment.',
+    ogTitle: 'GERAK — You don’t have to be an athlete to start living healthier.',
     ogDescription:
-      'From 105kg and a panic attack to an app that helps you move, rest and calm your mind. Offline-first, no account, no ads.',
-    twitterTitle: 'GERAK — Every Move Matters.',
+      'Start with one small step. Movement, rest, calm and nutrition in one app. GERAK Pro introductory price RM9.90, one-time payment.',
+    twitterTitle: 'GERAK — You don’t have to be an athlete to start living healthier.',
     twitterDescription:
-      'An offline-first fitness and wellness app. Move, rest and calm — no account, no ads.',
+      'Offline-first wellness app for movement, rest and calm. Free to start. GERAK Pro introductory price RM9.90, one-time payment.',
   };
 
   const metaEls = {
