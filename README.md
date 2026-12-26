@@ -35,6 +35,7 @@ Tiada langkah binaan diperlukan — ini laman statik.
 
 - Hero berpusatkan manusia: *Tak perlu menjadi atlet untuk mula hidup lebih sihat.*
 - Kisah pencipta (Razman Zainal): 105kg → perubahan gaya hidup → larian jarak jauh & marathon, 18 tahun programmer, GERAK dibina dengan bantuan alat AI.
+- Pencapaian peribadi: poster 42K Sepang District Run (4:16:10) dan Morning Run 21.09 km, dengan statistik sesi sebenar dalam BM/EN.
 - Manfaat sebelum ciri: GPS luar talian, latihan kekuatan, tidur & rehat, ketenangan minda, AI Food Scan (dengan pendedahan anggaran AI).
 - Tiga Tonggak, bento ciri aplikasi, Telegram Coach Connect (termasuk penafian tiada coaching peribadi).
 - Semua tangkapan skrin promosi ialah **mod gelap** daripada aplikasi sebenar dengan data demonstrasi sintetik (`tool/screenshots/dark_web` dalam repo aplikasi; tiada nombor telefon sebenar).
