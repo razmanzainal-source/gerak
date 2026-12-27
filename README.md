@@ -16,7 +16,7 @@ index.html                 Halaman tunggal (BM lalai, teks EN melalui atribut da
 css/styles.css             Gaya, tipografi, susun atur responsif, mod gerak dikurangkan
 js/main.js                 Togol bahasa, menu mudah alih, lightbox, galeri, FAQ, animasi reveal
 assets/fonts/              Sora + Plus Jakarta Sans (fail woff2 variable, lesen OFL disertakan)
-assets/images/             Tangkapan skrin aplikasi mod gelap (WebP), foto peribadi, logo, og-image.jpg
+assets/images/             Tangkapan skrin aplikasi mod gelap, sampel kad kongsi baharu (share-*.webp), foto peribadi, logo, og-image.jpg
 favicon.png                Ikon pelayar
 apple-touch-icon.png       Ikon iOS
 .nojekyll                  Mematikan pemprosesan Jekyll GitHub Pages
@@ -36,6 +36,7 @@ Tiada langkah binaan diperlukan — ini laman statik.
 - Hero berpusatkan manusia: *Tak perlu menjadi atlet untuk mula hidup lebih sihat.*
 - Kisah pencipta (Razman Zainal): 105kg → perubahan gaya hidup → larian jarak jauh & marathon, 18 tahun programmer, GERAK dibina dengan bantuan alat AI.
 - Pencapaian peribadi: poster 42K Sepang District Run (4:16:10) dan Morning Run 21.09 km, dengan statistik sesi sebenar dalam BM/EN.
+- Kongsi Kad / Share Studio: tiga templat pemakanan (Editorial, Performance, Minimal) dan 12 templat poster aktiviti, format 4:5/1:1/9:16/16:9, eksport 1080 px, logo GERAK sahaja tanpa watermark; galeri enam kad sampel sebenar (WebP) dengan lightbox.
 - Manfaat sebelum ciri: GPS luar talian, latihan kekuatan, tidur & rehat, ketenangan minda, AI Food Scan (dengan pendedahan anggaran AI).
 - Tiga Tonggak, bento ciri aplikasi, Telegram Coach Connect (termasuk penafian tiada coaching peribadi).
 - Semua tangkapan skrin promosi ialah **mod gelap** daripada aplikasi sebenar dengan data demonstrasi sintetik (`tool/screenshots/dark_web` dalam repo aplikasi; tiada nombor telefon sebenar).
