@@ -42,7 +42,7 @@ Tiada langkah binaan diperlukan — ini laman statik.
 - Semua tangkapan skrin promosi ialah **mod gelap** daripada aplikasi sebenar dengan data demonstrasi sintetik (`tool/screenshots/dark_web` dalam repo aplikasi; tiada nombor telefon sebenar).
 - Free vs Pro: Free ialah percuma selamanya (bukan percubaan); Pro **harga pengenalan RM9.90**, sekali bayar, tiada langganan, tiada coaching wajib.
 - Privasi jujur: teras luar talian vs ciri yang memerlukan internet.
-- 13 FAQ dwibahasa, CTA akses awal melalui e-mel, pautan undang-undang.
+- 13 FAQ dwibahasa, panel **Akan datang / Coming soon** untuk App Store & Google Play (tiada CTA akses awal), pautan undang-undang.
 
 ## Mengemas kini teks dua bahasa
 
