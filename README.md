@@ -16,7 +16,7 @@ index.html                 Halaman tunggal (BM lalai, teks EN melalui atribut da
 css/styles.css             Gaya, tipografi, susun atur responsif, mod gerak dikurangkan
 js/main.js                 Togol bahasa, menu mudah alih, lightbox, galeri, FAQ, animasi reveal
 assets/fonts/              Sora + Plus Jakarta Sans (fail woff2 variable, lesen OFL disertakan)
-assets/images/             Tangkapan skrin aplikasi mod gelap, sampel kad kongsi baharu (share-*.webp), foto peribadi, logo, og-image.jpg
+assets/images/             Tangkapan skrin aplikasi mod gelap, sampel kad kongsi (share-*.webp), foto peribadi, logo, og-image.jpg
 favicon.png                Ikon pelayar
 apple-touch-icon.png       Ikon iOS
 .nojekyll                  Mematikan pemprosesan Jekyll GitHub Pages
@@ -37,13 +37,13 @@ Tiada langkah binaan diperlukan — ini laman statik.
 - Kisah pencipta (Razman Zainal): 105kg → perubahan gaya hidup → larian jarak jauh & marathon, 18 tahun programmer, GERAK dibina dengan bantuan alat AI.
 - Pencapaian peribadi: poster 42K Sepang District Run (4:16:10) dan Morning Run 21.09 km, dengan statistik sesi sebenar dalam BM/EN.
 - Kongsi Kad / Share Studio: tiga templat pemakanan (Editorial, Performance, Minimal) dan 12 templat poster aktiviti, format 4:5/1:1/9:16/16:9, eksport 1080 px, logo GERAK sahaja tanpa watermark; galeri enam kad sampel sebenar (WebP) dengan lightbox.
-- Galeri: ditambah 5 tangkapan skrin baharu daripada peranti — AI Food Scan (Nasi Kandar 792 kcal, Roti Canai 663 kcal), Rekod GPS (pilihan aktiviti Walking/Running/Hiking/Cycling), Kad kongsi Minimal (Dinner 602 kcal) dan Editor Share card (Minimal 9:16).
+- Galeri: ditambah tangkapan skrin baharu daripada peranti — AI Food Scan (Nasi Kandar 792 kcal, Roti Canai 663 kcal) dan Rekod GPS (pilihan aktiviti Walking/Running/Hiking/Cycling). Tangkapan skrin lama kad kongsi (tagline lama) telah dibuang; sampel kad kongsi terkini berada di bahagian Kongsi Kad.
 - Manfaat sebelum ciri: GPS luar talian, latihan kekuatan, tidur & rehat, ketenangan minda, AI Food Scan (dengan pendedahan anggaran AI).
 - Tiga Tonggak, bento ciri aplikasi, Telegram Coach Connect (termasuk penafian tiada coaching peribadi).
 - Semua tangkapan skrin promosi ialah **mod gelap** daripada aplikasi sebenar dengan data demonstrasi sintetik (`tool/screenshots/dark_web` dalam repo aplikasi; tiada nombor telefon sebenar).
 - Free vs Pro: Free ialah percuma selamanya (bukan percubaan); Pro **harga pengenalan RM9.90**, sekali bayar, tiada langganan, tiada coaching wajib.
 - Privasi jujur: teras luar talian vs ciri yang memerlukan internet.
-- 13 FAQ dwibahasa, panel **Akan datang / Coming soon** untuk App Store & Google Play (tiada CTA akses awal), pautan undang-undang.
+- 13 FAQ dwibahasa, panel ketersediaan **Kini di App Store / Available now on the App Store** dengan pautan App Store sebenar dan **Google Play · Akan datang / coming soon**, pautan undang-undang.
 
 ## Mengemas kini teks dua bahasa
 
