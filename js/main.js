@@ -13,15 +13,15 @@
      ------------------------------------------------------------------------ */
   const LANG_KEY = 'gerak-lang';
   const EN = {
-    title: 'GERAK — You don’t have to be an athlete to start living healthier. | Offline-first wellness app',
+    title: 'GERAK — You don’t have to be an athlete to start living healthier. | Offline-first lifestyle app',
     description:
-      'Start with one small step. Track movement, protect your rest, calm your mind and understand your nutrition in GERAK — an offline-first wellness app. Free to start; GERAK Pro introductory price RM9.90, one-time payment.',
+      'Start with one small step. GERAK is an offline-first lifestyle app for ordinary people who want to move, eat more mindfully, rest properly and manage stress — free to download, no GERAK account, no ads.',
     ogTitle: 'GERAK — You don’t have to be an athlete to start living healthier.',
     ogDescription:
-      'Start with one small step. Movement, rest, calm and nutrition in one app. GERAK Pro introductory price RM9.90, one-time payment.',
+      'An offline-first lifestyle app for ordinary people. Move, rest and calm — start free, no GERAK account, no ads. GERAK Pro introductory price RM9.90, one-time payment.',
     twitterTitle: 'GERAK — You don’t have to be an athlete to start living healthier.',
     twitterDescription:
-      'Offline-first wellness app for movement, rest and calm. Free to start. GERAK Pro introductory price RM9.90, one-time payment.',
+      'Offline-first lifestyle app for movement, rest and calm. Start free, no GERAK account, no ads.',
   };
 
   const metaEls = {
