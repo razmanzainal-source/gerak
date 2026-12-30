@@ -79,11 +79,11 @@ Tiada langkah binaan diperlukan — ini laman statik.
 - Harga: GERAK Free **RM0**; GERAK Pro **harga pengenalan RM9.90** (sekali bayar, MYR untuk Malaysia; harga kedai aplikasi mungkin berbeza mengikut wilayah). Tiada langganan.
 - Lesen fon: lihat `assets/fonts/OFL-*.txt` (SIL Open Font License 1.1).
 
-## Perlu pengesahan pemilik sebelum publication seterusnya (PRIVACY GATE)
+## Pengesahan pemilik & privasi
 
-> **Jangan push ke produksi sehingga persetujuan keluarga disahkan.** Baseline live `3aa7bb5` sudah memaparkan foto keluarga; perubahan tempatan belum di-push. Jika persetujuan tidak dapat disahkan, sembunyikan `.family-photo`/bahagian foto sebelum deploy.
+> **Kemas kini 30 Dis 2026:** pemilik mengesahkan persetujuan keluarga dan memberi kebenaran “okey cun.. proceed”; commit `f02b2db` telah di-push ke produksi. Halaman hanya menyebut “keluarga” (tiada nama/umur anak).
 
-- **Persetujuan keluarga:** foto `story-family-sunset.webp` (Razman bersama keluarga) memerlukan pengesahan persetujuan keluarga sebelum diterbitkan; sila sahkan juga sama ada nama/umur anak boleh disebut (halaman hanya menyebut “keluarga”).
+- **Persetujuan keluarga:** foto `story-family-sunset.webp` (Razman bersama keluarga) — persetujuan keluarga telah disahkan oleh pemilik pada 30 Dis 2026 sebelum push. Jika status persetujuan berubah, sembunyikan `.family-photo`/bahagian foto dan deploy semula.
 - **Fakta perjalanan & kesihatan:** sahkan tabiat lama (merokok/vape berlebihan, tidur tidak teratur, makanan diproses, tekanan kerja, kurang aktiviti), berat ~30 kg turun naik, serangan panik pertama, GERD/gastrik/gangguan kebimbangan, ~6 bulan sukar tidur berbaring (subject to owner verification), pemulihan ~1 tahun, peluang kedua/Allah, dan marathon 2026 — kekal tepat, tidak keterlaluan, tiada janji penyembuhan.
 - **Nama acara marathon:** “Sepang District Run” telah **dibuang** daripada halaman kerana belum disahkan dengan bukti asal; halaman hanya menyatakan marathon penuh 29 Ogos 2026, 42.20 km / 4:16:10 (COROS). Sahkan nama acara sebelum menambah semula.
 - **Harga & ketersediaan:** App Store live (pautan disemak 200); GERAK Free RM0, Pro RM9.90 harga pengenalan sekali bayar; Google Play masih “akan datang”. Sahkan harga App Store semasa dan konsistensi CTA Pro (kini pautan App Store) sebelum push. Tiada perubahan konfigurasi IAP.
