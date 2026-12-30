@@ -5,7 +5,7 @@ Laman pendaratan rasmi untuk **GERAK**, aplikasi gaya hidup luar talian untuk or
 **Setiap Gerak Bermakna. / Every Move Matters.**  
 **Selamat tinggal zon selesa. / Goodbye, comfort zone.**
 
-- URL: <https://razmanzainal-source.github.io/gerak/>
+- URL: <https://gerak-showcase.pages.dev/>
 - Bahasa: BM (lalai) + EN, tersimpan secara setempat melalui `localStorage`
 - Tiada analitik, tiada pengiklanan, tiada skrip pihak ketiga, tiada permintaan rangkaian selain fail di laman ini
 

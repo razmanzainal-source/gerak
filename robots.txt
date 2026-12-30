@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://razmanzainal-source.github.io/gerak/sitemap.xml
+Sitemap: https://gerak-showcase.pages.dev/sitemap.xml
